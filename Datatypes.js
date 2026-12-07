@@ -38,3 +38,58 @@ console.log(typeof runningDaily);
 let box;
 console.log(box);
 console.log(typeof box)
+
+//BiInt
+
+// let = accountNo = 857398538584383983 n;
+// console.log(accountNo);
+// console.log(typeof accountNo);
+
+//Symbol
+
+// let javaTrainer = "pavan";
+// let model = "pavan";
+// console.log(javaTrainer);
+// console.log(typeof javaTrainer);
+// console.log(javaTrainer == model)
+
+// let PythonTrainer = symbol("Monty");
+// let model1 = symbol("Monty");
+// console.log(PythonTrainer);
+// console.log(typeof PythonTrainer);
+// console.log(PythonTrainer == model1)
+
+
+//NonPrimitve Dtatype
+
+//Array
+
+let marks = [57, 89, 76, 67, 89, 90];
+
+console.log(marks);
+console.log(typeof marks);
+//Object-Array are not a separateprimitive data type, they are a specialized type of object
+
+let random = [20, true, false, "nani", 'Nagesh']
+console.log(random);
+console.log(typeof random);
+
+//object  the object  is a Key value pair it is reprasented as {} 
+
+let breakfast = {
+    name: "idly",
+    type: "sambar",
+    price: 40,
+    isTasty: true
+}
+console.log(breakfast)
+console.log(typeof breakfast)
+
+//Function
+
+function add(a, b) {
+    console.log(a + b)
+}
+add(20, 60)
+add(0, 70)
+add(54, 1)
