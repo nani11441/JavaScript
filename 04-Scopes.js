@@ -59,14 +59,30 @@
 
 //03-Block scope
 
-{
-    var name1 = "nagesh"
-    let name2 = "sai"
-    const name3 = "Shiva"
-    console.log(name1)
-    console.log(name2)
-    console.log(name3)
-}
+// {
+//     var name1 = "nagesh"
+//     let name2 = "sai"
+//     const name3 = "Shiva"
+//     console.log(name1)
+//     console.log(name2)
+//     console.log(name3)
+// }
 // console.log(name1)//this outside outputa are not work
 // console.log(name2)
 // console.log(name3)
+// 
+
+//!Lexical Scope
+function outer() {
+    var chips1 = "Lays"
+    let chips2 = "Bingo"
+    const chips3 = "SpicyWheels"
+
+    function inner() {
+        console.log(chips1) //Lays
+        console.log(chips2) //Bingo
+        console.log(chips3) //SpicyWheels
+    }
+    inner()
+}
+outer()
