@@ -133,3 +133,83 @@
 // console.log(!false) //true
 // console.log(!(10 > 5)) //false
 // console.log(!(10 < 5)) //true
+
+//! 5. ASSIGNMENT OPERATORS
+//! += -= *= /= %=
+
+//* +=
+let num = 10
+num += 5
+console.log(num) //15
+num += "10"
+console.log(num) //1510
+
+//* -=
+let num4 = 20
+num4 -= 5
+console.log(num4) //15
+num4 -= "5"
+console.log(num4) //10
+
+//* *=
+let num5 = 5
+num5 *= 2
+console.log(num5) //10
+num5 *= "2"
+console.log(num5) //20
+
+//* /=
+let num6 = 20
+num6 /= 2
+console.log(num6) //10
+num6 /= "2"
+console.log(num6) //5
+
+//* %=
+let num7 = 10
+num7 %= 3
+console.log(num7) //1
+num7 %= "2"
+console.log(num7) //1
+
+//! 6. TERNARY / CONDITIONAL OPERATOR
+//!Syntax: condition ? trueBlock : falseBlock
+
+//* EXAMPLE 1
+let attendingJsClass = false;
+attendingJsClass ? console.log("Js chala easy subject") : console.log("Js chala difficult subject")
+
+//* EXAMPLE 2
+let value = 5
+let result = value % 2 == 0 ? value + " is a even number" : value + " is a odd number"
+console.log(result)
+
+//* EXAMPLE 3
+let amount = 200
+let results = amount >= 150 ? "Eat Chicken Biryani" : "Muskoni Pg lo Tinnu"
+console.log(results) //Eat Chicken Biryani
+
+
+//! 7. UNARY OPERATORS
+
+//* UNARY PLUS (+)
+console.log(+"10") //10
+console.log(typeof + "10") //number
+console.log(+"100abc") //NaN
+
+//* UNARY MINUS (-)
+console.log(-"10") //-10
+console.log(-true) //-1
+console.log(-false) //-0
+
+//!Falsy Values IN Javascript:
+// -- > Falsy values are values that become false when converted to a Boolean.
+// false
+// 0
+//     -
+//     0
+// 0 n(Zero n)
+// "" (Empty String)
+// null
+// undefined
+// NaN
