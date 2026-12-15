@@ -52,3 +52,49 @@ function sub(a, b) {
 }
 console.log(sub(10, 5));
 console.log(sub(1, 3));
+
+//!Function Expression
+//are those where a function is stored inside a variable.
+//In Function Expression, functions are treated as values.
+
+
+// Example of function expression
+
+let example = function demo() {
+    console.log("Hi")
+}
+example()
+
+//!1)Anonymous Function
+//are those which doesnot have a function name.
+//mostly used as callback fn
+
+//*Example 1:
+let anonymous1 = function() {
+    console.log("Ac Working....")
+}
+anonymous1()
+
+//*Example 2:
+let anonymous2 = function(firstName, lastName) {
+    return "My fullname is " + firstName + " " + lastName
+}
+console.log(anonymous2("Virat", "Kohli"))
+console.log(anonymous2("Rohit", "Sharma"))
+
+//example 3
+
+const product = function(a, b) {
+    console.log(a * b)
+}
+product(10, 30)
+product(12, 2)
+
+//Example 4
+
+const wish = function(user) {
+    return "welcome" + user:
+}
+console.log(wish("Nani"));
+let output = wish("Nagesh");
+console.log(output);
