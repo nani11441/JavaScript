@@ -98,3 +98,49 @@ const wish = function(user) {
 console.log(wish("Nani"));
 let output = wish("Nagesh");
 console.log(output);
+
+//! ii)Arrow Function
+// ES6 (2015).
+// shorter syntax to create a function.
+// doesnot have function keyword as well as function name.
+// modern js and react applications.
+// lambda expressions.
+
+//*Example 1: (Normal Arrow Function)
+let breakfast = () => {
+    console.log("Had Breakfast?")
+}
+breakfast()
+
+//*Example 2: (Parameterized Arrow Function)
+let div = (a, b) => {
+    console.log(a / b)
+}
+div(9, 3)
+div(9, 4)
+
+//*Types (Based on return keyword)
+
+//! a)Explicit Return Arrow Function
+// If you need to return a value and if you use return keyword then it is a explicit return arrow function.
+let explicit = (a, b) => {
+    return a + b
+}
+console.log(explicit(2, 3))
+
+//! b)Implicit Return Arrow Function
+// If you need to return a value and we dont use return keyword then it is a implicit return arrow function.
+// Single line expressions
+// remove return keyword as well as curly braces
+let implicit = (a, b) => a + b
+console.log(implicit(2, 3))
+
+//!Behavior
+
+//* a)Single Parameter (No need to specify parenthesis for parameters)
+const askSomething = msg => msg
+console.log(askSomething("How is your life going on?"))
+
+//* b)No Parameters (If there are no parameters then we can replace parenthesis with underscore)
+const hadChai = _ => true
+console.log(hadChai())
