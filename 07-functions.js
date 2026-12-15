@@ -93,7 +93,7 @@ product(12, 2)
 //Example 4
 
 const wish = function(user) {
-    return "welcome" + user:
+    return "welcome :" + user;
 }
 console.log(wish("Nani"));
 let output = wish("Nagesh");
