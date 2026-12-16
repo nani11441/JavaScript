@@ -152,20 +152,49 @@
 //avoid global scope pollution.
 
 //*Example 1
-(function normal() {
-    console.log("I am Normal IIFE")
-})();
+// (function normal() {
+//     console.log("I am Normal IIFE")
+// })();
 
 //*Example 2:
-(function(a, b) {
-    console.log(a + b)
-})(2, 3);
+// (function(a, b) {
+//     console.log(a + b)
+// })(2, 3);
 
 //*Example 3:
-let result = ((a, b) => a ** b)
-console.log(result(2, 3));
+// let result = ((a, b) => a ** b)
+// console.log(result(2, 3));
 
 // *Example 4:
-(() => {
-    console.log("So please dont late to the class")
-})();
+// (() => {
+//     console.log("So please dont late to the class")
+// })();
+
+//!Higher Order Function and Callback Function
+//A function can be a hof if -
+
+//i) function accepts another function as an argument
+//The function passed as a value(argument) to hof is called as callback fn
+//*Example 1:
+function greet(name) {
+    console.log("Good Evening " + name)
+}
+
+function user(name, fn) {
+    fn(name) //greet("Nagesh")
+}
+user("Nagesh", greet)
+user("Prasad", greet)
+
+//*Example 2:
+let add = (a, b) => a + b
+let sub = (a, b) => a - b
+let mul = (a, b) => a * b
+let div = (a, b) => a / b
+let calculator = (a, b, fn) => fn(a, b) //add(10,20) //30
+console.log(calculator(10, 20, add))
+console.log(calculator(10, 20, sub))
+console.log(calculator(10, 20, mul))
+console.log(calculator(10, 20, div))
+
+//*Example 3:
