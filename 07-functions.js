@@ -163,7 +163,7 @@
 
 //*Example 3:
 let result = ((a, b) => a ** b)
-console.log(result(2, 3))
+console.log(result(2, 3));
 
 // *Example 4:
 (() => {
