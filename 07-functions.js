@@ -198,3 +198,17 @@ console.log(calculator(10, 20, mul))
 console.log(calculator(10, 20, div))
 
 //*Example 3:
+let add1 = (a, b) => a + b;
+let sub1 = (a, b) => a - b;
+let mul1 = (a, b) => a * b;
+let div1 = (a, b) => a / b;
+
+let calculator1 = (a, b, fn) => {
+    return fn(a, b) //add(10,20) //30
+}
+console.log(calculator(10, 20, add1))
+console.log(calculator(10, 20, sub1))
+console.log(calculator(10, 20, mul1))
+console.log(calculator(10, 20, div1))
+
+//Note: The function which is passed as an argument to hof is called as callback function.
