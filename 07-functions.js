@@ -214,7 +214,7 @@
 //Note: The function which is passed as an argument to hof is called as callback function.
 
 
-//ii) function returns another function
+//!ii) function returns another function
 
 //*Example 1:
 function outer() {
@@ -223,10 +223,10 @@ function outer() {
         console.log("Inner Function Executed")
     }
 }
-// 1 st way of executing
+//* 1 st way of executing
 let res = outer()
 res()
-    // @2nd way of executing(Currying)
+    //* @2nd way of executing(Currying)
 outer()()
 
 //*Example 2:
@@ -242,13 +242,13 @@ let qspiders = () => {
             }
         }
     }
-    // @1st way of executing
+    //* @1st way of executing
 let res1 = qspiders()
 let res2 = res1()
 let res3 = res2()
 res3()
 
-//@2nd way of executing (Currying)
+//*@2nd way of executing (Currying)
 qspiders()()()()
 
 //** ii) Function returns another function
@@ -261,11 +261,11 @@ function outer() {
     }
 }
 
-//@1st Way of executing
+//*@1st Way of executing
 let result = outer()
 result()
 
-//@2nd Way of executing
+//*@2nd Way of executing
 outer()()
 
 //**Example 2:
@@ -282,13 +282,13 @@ const qspider = () => {
     }
 }
 
-//@1st Way of executing
+//*@1st Way of executing
 let step1 = qspider()
 let step2 = step1()
 let step3 = step2()
 step3()
 
-//@2nd Way of executing (Currying)
+//*@2nd Way of executing (Currying)
 qspider()()()()
 
 //**Example 3:
@@ -301,10 +301,33 @@ function lunch() {
     }
 }
 
-//@1st Way of executing
+//*@1st Way of executing
 let l1 = lunch()
 let l2 = l1()
 l2()
 
-//@2nd Way of executing (Currying)
+//*@2nd Way of executing (Currying)
 lunch()()();
+
+//!Function Currying
+//It is the process of transforming a function taking multiple arguments into nested series of function taking single argument
+
+//*Function taking multiple arguments
+function add1(a, b, c) {
+    return a + b + c
+}
+console.log(add1(10, 20, 30))
+
+//*Nested series of function taking single argument
+function add2(a) {
+    return function(b) {
+        return function(c) {
+            return a + b + c
+        }
+    }
+}
+console.log(add2(10)(20)(30))
+
+//*Implicit return arrow function
+let add3 = a => b => c => a + b + c
+console.log(add3(10)(20)(30))
