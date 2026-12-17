@@ -176,39 +176,135 @@
 //i) function accepts another function as an argument
 //The function passed as a value(argument) to hof is called as callback fn
 //*Example 1:
-function greet(name) {
-    console.log("Good Evening " + name)
-}
+// function greet(name) {
+//     console.log("Good Evening " + name)
+// }
 
-function user(name, fn) {
-    fn(name) //greet("Nagesh")
-}
-user("Nagesh", greet)
-user("Prasad", greet)
+// function user(name, fn) {
+//     fn(name) //greet("Nagesh")
+// }
+// user("Nagesh", greet)
+// user("Prasad", greet)
 
 //*Example 2:
-let add = (a, b) => a + b
-let sub = (a, b) => a - b
-let mul = (a, b) => a * b
-let div = (a, b) => a / b
-let calculator = (a, b, fn) => fn(a, b) //add(10,20) //30
-console.log(calculator(10, 20, add))
-console.log(calculator(10, 20, sub))
-console.log(calculator(10, 20, mul))
-console.log(calculator(10, 20, div))
+// let add = (a, b) => a + b
+// let sub = (a, b) => a - b
+// let mul = (a, b) => a * b
+// let div = (a, b) => a / b
+// let calculator = (a, b, fn) => fn(a, b) //add(10,20) //30
+// console.log(calculator(10, 20, add))
+// console.log(calculator(10, 20, sub))
+// console.log(calculator(10, 20, mul))
+// console.log(calculator(10, 20, div))
 
 //*Example 3:
-let add1 = (a, b) => a + b;
-let sub1 = (a, b) => a - b;
-let mul1 = (a, b) => a * b;
-let div1 = (a, b) => a / b;
+// let add1 = (a, b) => a + b;
+// let sub1 = (a, b) => a - b;
+// let mul1 = (a, b) => a * b;
+// let div1 = (a, b) => a / b;
 
-let calculator1 = (a, b, fn) => {
-    return fn(a, b) //add(10,20) //30
-}
-console.log(calculator(10, 20, add1))
-console.log(calculator(10, 20, sub1))
-console.log(calculator(10, 20, mul1))
-console.log(calculator(10, 20, div1))
+// let calculator1 = (a, b, fn) => {
+//     return fn(a, b) //add(10,20) //30
+// }
+// console.log(calculator(10, 20, add1))
+// console.log(calculator(10, 20, sub1))
+// console.log(calculator(10, 20, mul1))
+// console.log(calculator(10, 20, div1))
 
 //Note: The function which is passed as an argument to hof is called as callback function.
+
+
+//ii) function returns another function
+
+//*Example 1:
+function outer() {
+    console.log("Outer Function Executed")
+    return function inner() {
+        console.log("Inner Function Executed")
+    }
+}
+// 1 st way of executing
+let res = outer()
+res()
+    // @2nd way of executing(Currying)
+outer()()
+
+//*Example 2:
+let qspiders = () => {
+        let trainer = "Monty";
+        return () => {
+            let subject = "Python";
+            return () => {
+                let durationInDays = 90;
+                return () => {
+                    console.log("My name is " + trainer + " i teach " + subject + " in " + durationInDays + " days")
+                }
+            }
+        }
+    }
+    // @1st way of executing
+let res1 = qspiders()
+let res2 = res1()
+let res3 = res2()
+res3()
+
+//@2nd way of executing (Currying)
+qspiders()()()()
+
+//** ii) Function returns another function
+
+//**Example 1:
+function outer() {
+    console.log("Outer Function Executed")
+    return function inner() {
+        console.log("Inner Function Executed")
+    }
+}
+
+//@1st Way of executing
+let result = outer()
+result()
+
+//@2nd Way of executing
+outer()()
+
+//**Example 2:
+const qspider = () => {
+    let trainer = "Monty";
+    return () => {
+        let subject = "Python";
+        return () => {
+            let durationInDays = 90
+            return () => {
+                console.log("Hi There ! Myself " + trainer + ",I teach " + subject + " in " + durationInDays + " days")
+            }
+        }
+    }
+}
+
+//@1st Way of executing
+let step1 = qspider()
+let step2 = step1()
+let step3 = step2()
+step3()
+
+//@2nd Way of executing (Currying)
+qspider()()()()
+
+//**Example 3:
+function lunch() {
+    const restaurant = "Krishnapattnam";
+    return function() {
+        return () => {
+            console.log(restaurant)
+        }
+    }
+}
+
+//@1st Way of executing
+let l1 = lunch()
+let l2 = l1()
+l2()
+
+//@2nd Way of executing (Currying)
+lunch()()()
