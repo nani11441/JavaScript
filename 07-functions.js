@@ -307,4 +307,4 @@ let l2 = l1()
 l2()
 
 //@2nd Way of executing (Currying)
-lunch()()()
+lunch()()();
