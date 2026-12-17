@@ -319,14 +319,14 @@ function add1(a, b, c) {
 console.log(add1(10, 20, 30))
 
 //*Nested series of function taking single argument
-function add2(a) {
-    return function(b) {
-        return function(c) {
-            return a + b + c
-        }
-    }
-}
-console.log(add2(10)(20)(30))
+// function add2(a) {
+//     return function(b) {
+//         return function(c) {
+//             return a + b + c
+//         }
+//     }
+// }
+// console.log(add2(10)(20)(30))
 
 //*Implicit return arrow function
 let add3 = a => b => c => a + b + c
