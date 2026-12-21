@@ -1,4 +1,4 @@
-//Re-declaration
+//!Re-declaration
 var userName = "Monty";
 var userName = "Pavan";
 console.log(userName); //Pavan
@@ -13,7 +13,7 @@ const salary = 50000;
 console.log(salary); //Uncaught SyntaxError: Identifier
 //'salary' has already been declared
 
-//Re-initialization
+//!Re-initialization
 var breakfast = "Dosa";
 breakfast = "Puri";
 console.log(breakfast); //Puri
@@ -27,7 +27,7 @@ price = 40;
 console.log(price); //Uncaught TypeError: Assignment to
 //constant variable.
 
-//Must initialize while declaration?
+//!Must initialize while declaration?
 var subject;
 console.log(subject); //undefined
 
