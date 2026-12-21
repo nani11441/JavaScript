@@ -24,7 +24,7 @@ console.log("End")
 //!TDZ (Temporal Dead Zone)
 // It is the time duration between the variable creation and its initialization
 
-//Hoisting
+//!Hoisting
 // is a default mechanism in which the declarations of
 // variables and functions are moved to the top of the scope.
 // If memory is allocated to the variables even before we
