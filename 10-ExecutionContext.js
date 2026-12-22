@@ -9,11 +9,31 @@
 
 //!Ex 2
 
-var a = 10;
-let b = 20;
+// var a = 10;
+// let b = 20;
 
-function example1() {
-    const c = 30;
-    console.log(a + b + c);
+// function example1() {
+//     const c = 30;
+//     console.log(a + b + c);
+// }
+// example1()
+
+//!Example 3
+console.log("Start");
+
+function one() {
+    var name1 = "Nani";
+    console.log(name1);
 }
-example1()
+let two = function() {
+    let name2 = "Nagesh";
+    console.log(name2);
+}
+const three = () => {
+    const name3 = "sai";
+    console.log(name3);
+}
+three()
+two()
+one()
+console.log("End")
