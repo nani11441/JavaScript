@@ -19,24 +19,24 @@
 // example1()
 
 //!Example 3
-console.log("Start");
+// console.log("Start");
 
-function one() {
-    var name1 = "Nani";
-    console.log(name1);
-}
-let two = function() {
-    let name2 = "Nagesh";
-    console.log(name2);
-}
-const three = () => {
-    const name3 = "sai";
-    console.log(name3);
-}
-three()
-two()
-one()
-console.log("End")
+// function one() {
+//     var name1 = "Nani";
+//     console.log(name1);
+// }
+// let two = function() {
+//     let name2 = "Nagesh";
+//     console.log(name2);
+// }
+// const three = () => {
+//     const name3 = "sai";
+//     console.log(name3);
+// }
+// three()
+// two()
+// one()
+// console.log("End")
 
 //!Clousers
 console.log("Start")
