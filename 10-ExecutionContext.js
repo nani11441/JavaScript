@@ -37,3 +37,19 @@ three()
 two()
 one()
 console.log("End")
+
+//!Clousers
+console.log("Start")
+
+function outer() {
+    var a = 10;
+    let b = 20;
+
+    function inner() {
+        const c = 30;
+        console.log(a + c);
+    }
+    inner()
+}
+outer();
+console.log("End")
