@@ -39,6 +39,13 @@
 // console.log("End")
 
 //!Clousers
+
+//!Closures:
+// A Closure is afunction that remembers and can access variables from its outer scope(lexical scope) even after the outerfunction has finished executing.
+//     -- > In simple words: A closure allows an innerfunction to access the variables of its parent function even after the parentfunction is completed.
+
+
+
 // console.log("Start")
 
 // function outer() {
