@@ -56,6 +56,7 @@
 
 //!Interview question
 
+console.log("Start")
 
 function counter() {
     let count = 0;
@@ -68,3 +69,4 @@ const increment = counter();
 increment();
 increment();
 increment();
+console.log("End")
