@@ -4,7 +4,8 @@
 
 //!Ways of creating a string
 
-//*1)Single Quotes ('')
+*
+// 1) Single Quotes('')
 // let trainer = 'Pavan';
 // console.log(trainer) //Pavan
 // console.log(typeof trainer) //string
