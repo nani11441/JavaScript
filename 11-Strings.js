@@ -83,15 +83,15 @@
 // negative index is supported
 // if startIndex is greater than endIndex it returns ""
 // if only startIndex is specified it starts extracting from that index till the last character
-// let str5 = "Classes starts at 08.30"
-// console.log(str5.slice(3)) //sses starts at 08.30
-// console.log(str5.slice(7, 10)) // st
-// console.log(str5.slice(10, 11)) //a
-// console.log(str5.slice(11, 11)) //""
-// console.log(str5.slice(-6, -2)) // 08.
-// console.log(str5.slice(4, -6)) //ses starts at
-// console.log(str5.slice(-6, 4)) //""
-// console.log(str5.slice(10, 2)) //""
+let str5 = "Classes starts at 08.30"
+console.log(str5.slice(3)) //sses starts at 08.30
+console.log(str5.slice(7, 10)) // st
+console.log(str5.slice(10, 11)) //a
+console.log(str5.slice(11, 11)) //""
+console.log(str5.slice(-6, -2)) // 08.
+console.log(str5.slice(4, -6)) //ses starts at
+console.log(str5.slice(-6, 4)) //""
+console.log(str5.slice(10, 2)) //""
 
 //!6)substring(startIndex,endIndex)
 // extract a portion of a string and return a new string
