@@ -19,6 +19,7 @@
 //!Accessing the elements of an array
 // To access the elements of an array we use the concept of indexing
 // Index always starts with zero
+// []doesnot support negative indexing
 // let actors = ["Prabhas", "Allu Arjun", "Ram Charan", "Nani"]
 // console.log(actors[0]) //Prabhas
 // console.log(actors[3]) //Nani
