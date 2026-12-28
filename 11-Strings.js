@@ -154,6 +154,7 @@ console.log(str7.includes("DA", 12)) //false
 // console.log(iplTeams.split("-")) //['SRH', 'DC', 'RCB', 'CSK MI']
 //!11)startsWith(searchString,startIndex)
 // checks weather the given searchString starts with the same characters of the given original string
+// if it starts with the searching value it returns true are false
 //if startIndex is negative it is treated as zero
 // default startIndex is considered as zero
 
