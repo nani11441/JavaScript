@@ -37,3 +37,4 @@ console.log(companies.length) //4
 console.log(companies[companies.length - 1]) //Amazon
 console.log(companies[companies.length - 2]) //Wipro
 console.log(companies[companies.length - 4]) //Tcs
+console.log(companies[companies.length - 3]) //infosys
