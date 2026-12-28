@@ -12,9 +12,9 @@
 // console.log(typeof snacks) //object
 
 //* 2)Array Constructor
-let user = new Array("Monty", 30, true, undefined)
-console.log(user) //['Monty', 30, true, undefined]
-console.log(typeof user) //object
+// let user = new Array("Monty", 30, true, undefined)
+// console.log(user) //['Monty', 30, true, undefined]
+// console.log(typeof user) //object
 
 //!Accessing the elements of an array
 // To access the elements of an array we use the concept of indexing
@@ -26,10 +26,10 @@ console.log(typeof user) //object
 // console.log(actors[-1]) //undefined
 
 //!Arrays are mutable?
-// let cities = ["Hyderabad", "Banglore", "Chennai", "Mumbai"]
-// console.log(cities) //['Hyderabad', 'Banglore', 'Chennai', 'Mumbai']
-// cities[2] = "Kerala"
-// console.log(cities) //['Hyderabad', 'Banglore', 'Kerala', 'Mumbai']
+let cities = ["Hyderabad", "Banglore", "Chennai", "Mumbai"]
+console.log(cities) //['Hyderabad', 'Banglore', 'Chennai', 'Mumbai']
+cities[2] = "Kerala"
+console.log(cities) //['Hyderabad', 'Banglore', 'Kerala', 'Mumbai']
 
 //!Length
 // let companies = ["Tcs", "Infosys", "Wipro", "Amazon"]
