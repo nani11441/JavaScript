@@ -26,13 +26,14 @@
 // console.log(actors[-1]) //undefined
 
 //!Arrays are mutable?
-let cities = ["Hyderabad", "Banglore", "Chennai", "Mumbai"]
-console.log(cities) //['Hyderabad', 'Banglore', 'Chennai', 'Mumbai']
-cities[2] = "Kerala"
-console.log(cities) //['Hyderabad', 'Banglore', 'Kerala', 'Mumbai']
+// let cities = ["Hyderabad", "Banglore", "Chennai", "Mumbai"]
+// console.log(cities) //['Hyderabad', 'Banglore', 'Chennai', 'Mumbai']
+// cities[2] = "Kerala"
+// console.log(cities) //['Hyderabad', 'Banglore', 'Kerala', 'Mumbai']
 
 //!Length
-// let companies = ["Tcs", "Infosys", "Wipro", "Amazon"]
-// console.log(companies.length) //4
-// console.log(companies[companies.length-1]) //Amazon
-// console.log(companies[companies.length-2]) //Wipro
+let companies = ["Tcs", "Infosys", "Wipro", "Amazon"]
+console.log(companies.length) //4
+console.log(companies[companies.length - 1]) //Amazon
+console.log(companies[companies.length - 2]) //Wipro
+console.log(companies[companies.length - 4]) //Tcs
