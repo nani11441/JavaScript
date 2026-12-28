@@ -155,6 +155,8 @@ console.log(str7.includes("DA", 12)) //false
 //!11)startsWith(searchString,startIndex)
 // checks weather the given searchString starts with the same characters of the given original string
 //if startIndex is negative it is treated as zero
+// default startIndex is considered as zero
+
 // let str11 = "Hope you had a proper sleep"
 // console.log(str11.startsWith("H")) //true
 // console.log(str11.startsWith("r")) //false
@@ -166,6 +168,8 @@ console.log(str7.includes("DA", 12)) //false
 //!12)endsWith(searchString,length)
 // checks weather the given searchString ends with the same characters of the given original string
 //if length is negative it is treated as zero
+// default length depends upon the string lenght
+
 // let str12 = "Here completes string concept"
 // console.log(str12.endsWith("ept")) //true
 // console.log(str12.endsWith("ppt")) //false
