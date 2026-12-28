@@ -26,12 +26,14 @@
 // console.log(actors[-1]) //undefined
 
 //!Arrays are mutable?
+// Once created can be changed
 // let cities = ["Hyderabad", "Banglore", "Chennai", "Mumbai"]
 // console.log(cities) //['Hyderabad', 'Banglore', 'Chennai', 'Mumbai']
 // cities[2] = "Kerala"
 // console.log(cities) //['Hyderabad', 'Banglore', 'Kerala', 'Mumbai']
 
 //!Length
+// is a property used to determine the total number of elements present in an array
 let companies = ["Tcs", "Infosys", "Wipro", "Amazon"]
 console.log(companies.length) //4
 console.log(companies[companies.length - 1]) //Amazon
