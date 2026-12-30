@@ -35,9 +35,90 @@
 
 //!Length
 // is a property used to determine the total number of elements present in an array
-let companies = ["Tcs", "Infosys", "Wipro", "Amazon"]
-console.log(companies.length) //4
-console.log(companies[companies.length - 1]) //Amazon
-console.log(companies[companies.length - 2]) //Wipro
-console.log(companies[companies.length - 4]) //Tcs
-console.log(companies[companies.length - 3]) //infosys
+// let companies = ["Tcs", "Infosys", "Wipro", "Amazon"]
+// console.log(companies.length) //4
+// console.log(companies[companies.length - 1]) //Amazon
+// console.log(companies[companies.length - 2]) //Wipro
+// console.log(companies[companies.length - 4]) //Tcs
+// console.log(companies[companies.length - 3]) //infosys
+// //!Basic Methods
+// let reasonsForBeingLate = ["Bus", "Lift"]
+// console.log(reasonsForBeingLate) //['Bus', 'Lift']
+
+//*1)push() -- adds element at the end of an array
+// reasonsForBeingLate.push("Traffic", "Sleep");
+// console.log(reasonsForBeingLate) //['Bus', 'Lift', 'Traffic', 'Sleep']
+
+//*2)pop() -- removes the last element of an array
+// reasonsForBeingLate.pop()
+// console.log(reasonsForBeingLate) //['Bus', 'Lift', 'Traffic']
+
+//*3)unshift() -- adds element at the starting of an array
+// reasonsForBeingLate.unshift("Petrol", "Puncture")
+// console.log(reasonsForBeingLate) //['Petrol', 'Puncture', 'Bus', 'Lift', 'Traffic']
+
+//*4)shift() -- removes the first element of an array
+// reasonsForBeingLate.shift()
+// console.log(reasonsForBeingLate) //['Puncture', 'Bus', 'Lift', 'Traffic']
+
+//! Methods:
+
+//!1)Array.isArray()
+// checks weather the given value is an array or not
+// if it is an array returns true else returns false
+//*Examples:
+// console.log(Array.isArray("Hello")) //false
+// console.log(Array.isArray(["Hello"])) //true
+// console.log(Array.isArray({})) //false
+// console.log(Array.isArray([])) //true
+
+//!2)toString()
+// converts given array to string
+// let subjects = ["Html", "Css", "Js"]
+// console.log(subjects.toString()) //"Html,Css,Js"
+// console.log(typeof subjects.toString()) //string
+
+//!3)concat()
+// combines one or more array into a new array
+// let java = ["Pavan", "Praveen", "Ajit"];
+// let python = ["Monty", "Deva", "Neeha"]
+// console.log(java.concat(python)) //['Pavan', 'Praveen', 'Ajit', 'Monty', 'Deva', 'Neeha']
+// console.log(python.concat("Ravi Sir","Pramod",java)) //['Monty', 'Deva', 'Neeha', 'Ravi Sir', 'Pramod', 'Pavan', 'Praveen', 'Ajit']
+
+//!4)join(separator)
+// combine the array elements based on the separator in between
+// output will be returned in the form of string
+// let reasonsForGettingSleep = ["Late","Boring","Ac"]
+// console.log(reasonsForGettingSleep.join("-")) //Late-Boring-Ac
+// console.log(reasonsForGettingSleep.join("😴")) //Late😴Boring😴Ac
+// console.log(reasonsForGettingSleep.join(" ")) //Late Boring Ac
+
+//!5)reverse()
+// reverses the array
+// let softDrinks = ["Coke", "Sprite", "Sting"]
+// console.log(softDrinks.reverse()) //['Sting', 'Sprite', 'Coke']
+
+//!6)includes(searchElement,startIndex)
+// checks weather the searchElement is present in the given original array or not.
+// returns true if the element is present else returns false.
+// supports negative indexing.
+let lunch = ["FriedRice", "WhiteRice", "Biryani", "CurdRice"]
+console.log(lunch.includes("Biryani")) //true
+console.log(lunch.includes("Egg")) //false
+console.log(lunch.includes("FriedRice", 2)) //false
+console.log(lunch.includes("Biryani", 2)) //true
+console.log(lunch.includes("Biryani", -3)) //true
+console.log(lunch.includes("Biryani", -1)) //false
+
+//!7)indexOf(searchElement,startIndex)
+// returns the index of the first occurence of the searchElement from the original Array.
+// if the element is present it returns index else returns -1
+// supports negative indexing.
+let distraction = ["Instagram", "Call", "Late", "Girls", "Call"];
+console.log(distraction.indexOf("Instagram")) //0
+console.log(distraction.indexOf("Call")) //1
+console.log(distraction.indexOf("Whatsapp")) //-1
+console.log(distraction.indexOf("Call", 2)) //4
+console.log(distraction.indexOf("Late", 3)) //-1
+console.log(distraction.indexOf("Late", -4)) //2
+console.log(distraction.indexOf("Late", -2)) //-1
