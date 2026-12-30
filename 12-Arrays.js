@@ -129,13 +129,40 @@
 // startIndex is inclusive where endIndex is exclusive
 // Negative index is supported
 // If startIndex is greater than endIndex it return empty array []
-let sweets = ["Jalebi", "Kalakand", "Laddu", "SoanPapdi", "Kaju", "Rasmalai"]
-console.log(sweets.slice(3)) //["SoanPapdi", "Kaju", "Rasmalai"]
-console.log(sweets.slice(2, 4)) //['Laddu', 'SoanPapdi']
-console.log(sweets.slice(4, 5)) //['Kaju']
-console.log(sweets.slice(4, 4)) //[]
-console.log(sweets.slice(1, -2)) //['Kalakand', 'Laddu', 'SoanPapdi']
-console.log(sweets.slice(-5, -3)) //['Kalakand', 'Laddu']
-console.log(sweets.slice(-100, 1)) //['Jalebi']
-console.log(sweets.slice(5, 2)) //[]
-console.log(sweets.slice(-2, -5)) //[]
+// let sweets = ["Jelabi", "Kalakand", "Laddu", "SoanPapdi", "Kaju", "Rasmalai"]
+// console.log(sweets.slice(3)) //["SoanPapdi", "Kaju", "Rasmalai"]
+// console.log(sweets.slice(2, 4)) //['Laddu', 'SoanPapdi']
+// console.log(sweets.slice(4, 5)) //['Kaju']
+// console.log(sweets.slice(4, 4)) //[empty]
+// console.log(sweets.slice(1, -2)) //['Kalakand', 'Laddu', 'SoanPapdi']
+// console.log(sweets.splice(-5, -3)) //['Kalakand', 'Laddu']
+// console.log(sweets.slice(-100, 1)) //['Jalebi']
+// console.log(sweets.slice(5, 2)) //[]
+// console.log(sweets.slice(-2, -5)) //[]
+// 
+
+//!9)splice(startIndex,deleteCount,elementsToBeAdded)
+// modify the array elements
+// returns the array of deleted elements
+// affects the original array
+// negative start index is supported
+
+//*Adding Elements
+// let sports = ["Cricket", "Hockey", "VolleyBall", "FootBall"]
+// console.log(sports.splice(2, 0, "Badminton", "Kabbadi")) //[]
+// console.log(sports) //['Cricket', 'Hockey', 'Badminton', 'Kabbadi', 'VolleyBall', 'FootBall']
+
+//*Deleting Elements
+// let hobbies = ["Sleeping", "Cooking", "Scrolling", "Chatting", "Reading"]
+// console.log(hobbies.splice(2, 2)) //['Scrolling', 'Chatting']
+// console.log(hobbies) //['Sleeping', 'Cooking', 'Reading']
+
+//*Modifying Elements 1
+// let cars = ["Kia", "Thar", "Bmw", "Audi", "Tesla"]
+// console.log(cars.splice(0, 2, "Alto", "Nano", "Verna")) //['Kia', 'Thar']
+// console.log(cars) //['Alto', 'Nano', 'Verna', 'Bmw', 'Audi', 'Tesla']
+
+//*Modifying Elements 2
+// let bikes = ["Ktm", "Tvs", "GT", "Pulsar", "Honda", "Splendor"]
+// console.log(bikes.splice(-3, 100, "Chetak")) //["Pulsar", "Honda", "Splendor"]
+// console.log(bikes) //['Ktm', 'Tvs', 'GT', 'Chetak']
