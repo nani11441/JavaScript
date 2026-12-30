@@ -166,3 +166,45 @@
 // let bikes = ["Ktm", "Tvs", "GT", "Pulsar", "Honda", "Splendor"]
 // console.log(bikes.splice(-3, 100, "Chetak")) //["Pulsar", "Honda", "Splendor"]
 // console.log(bikes) //['Ktm', 'Tvs', 'GT', 'Chetak']
+
+//!Higher Order Methods
+// accept callback function s as an argument
+// they simplify the concept of looping
+// widely used in modern javaScript and react application
+
+//*1)forEach(function(element,index,array))
+
+// itteration upon the array element and perform a specific operation
+// it cannot return values if returned give udefined
+
+// let mobile = ["Samsung", "Oppo", "Nokia", "Vivo"]
+// mobile.forEach((element, index, array) => {
+//   console.log(element.toLowerCase())
+//   console.log(element.length)
+//   console.log(index)
+//   console.log(array)
+// })
+
+//*2)map(function(element,index,array))
+// itterates upon the array  elements and perform a specific operation 
+// it return an array of transformed elements
+// let laptops = ["Samsung", "Oppo", "Nokia", "Vivo"]
+// laptops.map((element, index, array) => {
+//   console.log(element.toLowerCase())
+//   console.log(element.length)
+//   console.log(index)
+//   console.log(array)
+// })
+
+//* forEach() vs map()
+// let numbers = [2, 5, 10]
+
+// let forEachOutput = numbers.forEach((num) => {
+//   return num * num
+// })
+// console.log(forEachOutput) //undefined
+
+// let mapOutput = numbers.map((num) => {
+//   return num * num
+// })
+// console.log(mapOutput) //[4,25,100]
