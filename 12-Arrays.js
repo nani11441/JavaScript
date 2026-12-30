@@ -102,23 +102,40 @@
 // checks weather the searchElement is present in the given original array or not.
 // returns true if the element is present else returns false.
 // supports negative indexing.
-let lunch = ["FriedRice", "WhiteRice", "Biryani", "CurdRice"]
-console.log(lunch.includes("Biryani")) //true
-console.log(lunch.includes("Egg")) //false
-console.log(lunch.includes("FriedRice", 2)) //false
-console.log(lunch.includes("Biryani", 2)) //true
-console.log(lunch.includes("Biryani", -3)) //true
-console.log(lunch.includes("Biryani", -1)) //false
+// let lunch = ["FriedRice", "WhiteRice", "Biryani", "CurdRice"]
+// console.log(lunch.includes("Biryani")) //true
+// console.log(lunch.includes("Egg")) //false
+// console.log(lunch.includes("FriedRice", 2)) //false
+// console.log(lunch.includes("Biryani", 2)) //true
+// console.log(lunch.includes("Biryani", -3)) //true
+// console.log(lunch.includes("Biryani", -1)) //false
 
 //!7)indexOf(searchElement,startIndex)
 // returns the index of the first occurence of the searchElement from the original Array.
 // if the element is present it returns index else returns -1
 // supports negative indexing.
-let distraction = ["Instagram", "Call", "Late", "Girls", "Call"];
-console.log(distraction.indexOf("Instagram")) //0
-console.log(distraction.indexOf("Call")) //1
-console.log(distraction.indexOf("Whatsapp")) //-1
-console.log(distraction.indexOf("Call", 2)) //4
-console.log(distraction.indexOf("Late", 3)) //-1
-console.log(distraction.indexOf("Late", -4)) //2
-console.log(distraction.indexOf("Late", -2)) //-1
+// let distraction = ["Instagram", "Call", "Late", "Girls", "Call"];
+// console.log(distraction.indexOf("Instagram")) //0
+// console.log(distraction.indexOf("Call")) //1
+// console.log(distraction.indexOf("Whatsapp")) //-1
+// console.log(distraction.indexOf("Call", 2)) //4
+// console.log(distraction.indexOf("Late", 3)) //-1
+// console.log(distraction.indexOf("Late", -4)) //2
+// console.log(distraction.indexOf("Late", -2)) //-1
+
+//!8)Slice(StartIndex,endindex)
+// used to extract a porstion of an array
+// return a new array
+// startIndex is inclusive where endIndex is exclusive
+// Negative index is supported
+// If startIndex is greater than endIndex it return empty array []
+let sweets = ["Jalebi", "Kalakand", "Laddu", "SoanPapdi", "Kaju", "Rasmalai"]
+console.log(sweets.slice(3)) //["SoanPapdi", "Kaju", "Rasmalai"]
+console.log(sweets.slice(2, 4)) //['Laddu', 'SoanPapdi']
+console.log(sweets.slice(4, 5)) //['Kaju']
+console.log(sweets.slice(4, 4)) //[]
+console.log(sweets.slice(1, -2)) //['Kalakand', 'Laddu', 'SoanPapdi']
+console.log(sweets.slice(-5, -3)) //['Kalakand', 'Laddu']
+console.log(sweets.slice(-100, 1)) //['Jalebi']
+console.log(sweets.slice(5, 2)) //[]
+console.log(sweets.slice(-2, -5)) //[]
