@@ -250,3 +250,18 @@ let result = integers.reduce((sum, ele) => {
     return sum += ele
 }, 0)
 console.log(result)
+
+//*8)sort(compareFn)
+// arranges the array elements in ascending order
+// *Note
+// a - b => Ascending Order
+// b - a => Descending Order
+//     -- > If compareFunction returns a negative value, 'a'
+// comes before 'b'.
+//     -- > If compareFunction returns a positive value, 'b'
+// comes before 'a'.
+//     -- > If compareFunction returns 0, positions remain unchanged.
+let numbers = [5, 1, 10, 45, 333, 3, 2, 4]
+console.log(numbers.sort()) //[1, 10, 2, 3, 333, 4, 45, 5]
+console.log(numbers.sort((a, b) => a - b)) //[1, 2, 3, 4, 5, 10, 45, 333]
+console.log(numbers.sort((a, b) => b - a)) //[333, 45, 10, 5, 4, 3, 2, 1]
