@@ -219,7 +219,7 @@ let filteredMarks = marks.filter((ele) => {
 })
 console.log(filteredMarks) //[75,90]
 
-//*4)find(fn(element,index,array))
+//4)find(fn(element,index,array))
 // return the first element the satisfy the condition
 // if none of the elements satisfy the condition it return undefined
 let findMarks = marks.find((ele) => {
