@@ -236,13 +236,15 @@
 // console.log(someMarks) //true
 
 //*6)every(fn(element,index,array))
-// return true
+// return true if all of the array elements satisfy the condition is false
+
 // let everyMarks = marks.every((ele) => {
 //   return ele > 50
 // })
 // console.log(everyMarks) //true
 
 //*7)reduce(fn(accumulator,element,index,array),initialValue)
+// transforms entire array into a single value
 // let integers = [1, 2, 3, 4, 5];
 // let result = integers.reduce((sum,ele) => {
 //   return sum+=ele
