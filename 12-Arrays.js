@@ -210,7 +210,9 @@
 // console.log(mapOutput) //[4,25,100]
 
 //*3)filter(fn(element,index,array))
-// return all the elements of an array that
+// return all the elements of an array that satisfy the condition
+// if none of the elements satisfy the condition it return empty array
+
 // let marks = [45, 75, 90, 35, 15]
 // let filteredMarks = marks.filter((ele) => {
 //   return ele > 50
@@ -218,18 +220,23 @@
 // console.log(filteredMarks) //[75,90]
 
 //*4)find(fn(element,index,array))
+// return the first element the satisfy the condition
+// if none of the elements satisfy the condition it return undefined
 // let findMarks = marks.find((ele) => {
 //   return ele > 50
 // })
 // console.log(findMarks) //75
 
 //*5)some(fn(element,index,array))
+// return true if atleast one of the array element satisfy the condition
+// if none of the element is satisfy the condition it return false
 // let someMarks = marks.some((ele) => {
 //   return ele > 50
 // })
 // console.log(someMarks) //true
 
 //*6)every(fn(element,index,array))
+// return true
 // let everyMarks = marks.every((ele) => {
 //   return ele > 50
 // })
